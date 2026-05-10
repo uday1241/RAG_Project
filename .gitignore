@@ -1,0 +1,29 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Project specific
+database_store/
+uploaded_assets/
+app/fix.py
+support_tickets.json
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
