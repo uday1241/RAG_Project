@@ -43,4 +43,4 @@ Run the Streamlit wrapper via the main script:
 python app/run.py
 ```
 
-## BY P,UdayKumar
+## BY P.Uday kumar
